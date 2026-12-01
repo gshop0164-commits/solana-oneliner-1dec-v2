@@ -5,10 +5,11 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "On Solana a joke coin can find a million traders before lunch — each trade costs less than the crumb on your keyboard.";
+  "On Solana, a joke coin can find a million traders before lunch — each trade costs less than the crumb on your keyboard.";
 
-if (LINE.length < 1 || LINE.length > 160) {
-  throw new Error(`entry must be 1-160 characters, got ${LINE.length}`);
+const length = [...LINE].length;
+if (length < 1 || length > 160) {
+  throw new Error(`entry must be 1-160 characters, got ${length}`);
 }
 if (LINE.includes("\n") || LINE.includes("\r")) {
   throw new Error("entry must be a single line");

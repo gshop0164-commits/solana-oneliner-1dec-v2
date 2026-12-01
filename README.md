@@ -5,6 +5,6 @@
 
 One line pitching Solana for the make.fun Solana One-Liner Open:
 
-> On Solana a joke coin can find a million traders before lunch — each trade costs less than the crumb on your keyboard.
+> On Solana, a joke coin can find a million traders before lunch — each trade costs less than the crumb on your keyboard.
 
 `main.ts` (Node 22, stdlib only) writes that single line to `entry.txt`.
